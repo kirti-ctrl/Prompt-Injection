@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Compass — Career Guidance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="Career Compass home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4L12 2z"/></svg>
+      </span>
+      <span>Career<span>Compass</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-item active" href="#assessment">
+        <svg viewBox="0 0 24 24"><path d="M4 13h6V4H4v9zm0 7h6v-4H4v4zm10 0h6v-9h-6v9zm0-16v4h6V4h-6z"/></svg>
+        Assessment
+      </a>
+      <a class="nav-item" href="#results">
+        <svg viewBox="0 0 24 24"><path d="M5 20V10m7 10V4m7 16v-7"/></svg>
+        My matches
+      </a>
+      <a class="nav-item" href="#how-it-works">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.01"/></svg>
+        How it works
+      </a>
+    </nav>
+
+    <div class="profile-card">
+      <div class="avatar">S</div>
+      <div>
+        <strong>Student profile</strong>
+        <span>Start exploring</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" type="button" aria-label="Open menu">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="step-indicator">
+        <span class="step active">1</span>
+        <span class="step-line"></span>
+        <span class="step">2</span>
+        <span class="step-line"></span>
+        <span class="step">3</span>
+      </div>
+      <span class="step-label">Profile assessment</span>
+    </header>
+
+    <div class="content">
+      <section class="assessment" id="assessment">
+        <div class="eyebrow">YOUR CAREER JOURNEY</div>
+        <h1>Discover a path that<br><em>fits you.</em></h1>
+        <p class="intro">Tell us what excites you and where your strengths lie. We’ll map your profile to career paths worth exploring.</p>
+
+        <form id="profile-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="interests">Interests <span>What energises you?</span></label>
+              <div class="input-wrap">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-7-10a4 4 0 017-2.65A4 4 0 0119 11c0 5.65-7 10-7 10z"/></svg>
+                <input id="interests" name="interests" placeholder="e.g. Technology, design, research">
+              </div>
+              <div class="suggestions" data-target="interests">
+                <button type="button">Technology</button><button type="button">Problem solving</button><button type="button">Creativity</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="skills">Skills <span>What can you do well?</span></label>
+              <div class="input-wrap">
+                <svg viewBox="0 0 24 24"><path d="M12 15.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM19.4 15a1.65 1.65 0 00.33 1.82l.06.06-1.91 1.91-.06-.06A1.65 1.65 0 0016 18.4a1.65 1.65 0 00-1 .6l-.09.14H11.8l-.09-.14a1.65 1.65 0 00-1-.6 1.65 1.65 0 00-1.82.33l-.06.06-1.91-1.91.06-.06A1.65 1.65 0 007.3 15a1.65 1.65 0 00-.6-1l-.14-.09V10.8l.14-.09a1.65 1.65 0 00.6-1 1.65 1.65 0 00-.33-1.82l-.06-.06 1.91-1.91.06.06A1.65 1.65 0 0010.7 6a1.65 1.65 0 001-.6l.09-.14h3.11l.09.14a1.65 1.65 0 001 .6 1.65 1.65 0 001.82-.33l.06-.06 1.91 1.91-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 00.6 1l.14.09v3.11l-.14.09a1.65 1.65 0 00-.6.71z"/></svg>
+                <input id="skills" name="skills" placeholder="e.g. Programming, communication">
+              </div>
+              <div class="suggestions" data-target="skills">
+                <button type="button">Programming</button><button type="button">Communication</button><button type="button">Research</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subjects">Favourite subjects <span>Choose your best classes</span></label>
+              <div class="input-wrap">
+                <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20V4H6.5A2.5 2.5 0 004 6.5v13zm0 0A2.5 2.5 0 006.5 22H20v-5"/></svg>
+                <input id="subjects" name="subjects" placeholder="e.g. Computer science, mathematics">
+              </div>
+              <div class="suggestions" data-target="subjects">
+                <button type="button">Computer science</button><button type="button">Mathematics</button><button type="button">Psychology</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="work_styles">Work style <span>How do you prefer to work?</span></label>
+              <div class="input-wrap">
+                <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zm13 10v-2a4 4 0 00-3-3.87m-2-11.3a4 4 0 010 7.75"/></svg>
+                <input id="work_styles" name="work_styles" placeholder="e.g. Independent, creative, team-based">
+              </div>
+              <div class="suggestions" data-target="work_styles">
+                <button type="button">Independent</button><button type="button">Team-based</button><button type="button">Creative</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="field goal-field">
+            <label for="goals">Career goal <span>Optional</span></label>
+            <textarea id="goals" name="goals" rows="3" placeholder="Where would you like to see yourself in the future?"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <p id="form-message" role="alert"></p>
+            <button class="primary-button" type="submit">
+              Find my matches
+              <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5l5 5-5 5"/></svg>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="results" id="results" hidden>
+        <div class="results-heading">
+          <div>
+            <div class="eyebrow">YOUR MATCHES</div>
+            <h2>Career paths for you</h2>
+          </div>
+          <button class="secondary-button" id="download-report" type="button">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5l5 5 5-5M5 21h14"/></svg>
+            Download report
+          </button>
+        </div>
+        <div class="recommendation-list" id="recommendation-list"></div>
+        <div class="refine-card">
+          <div>
+            <strong>Refine your matches</strong>
+            <span>Tell the agent to add or remove a profile factor.</span>
+          </div>
+          <div class="refine-input">
+            <input id="feedback" placeholder="Try: add interest: robotics">
+            <button id="apply-feedback" type="button">Update</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="how" id="how-it-works">
+        <div><strong>35%</strong><span>Interests</span></div>
+        <div><strong>35%</strong><span>Skills</span></div>
+        <div><strong>20%</strong><span>Subjects</span></div>
+        <div><strong>10%</strong><span>Work style</span></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
